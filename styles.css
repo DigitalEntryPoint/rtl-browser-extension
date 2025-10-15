@@ -9,14 +9,14 @@ body {
   background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
   min-height: 100vh;
   display: flex;
-  align-items: center;
+  /* align-items: center; */
   justify-content: center;
 }
 
 .container {
   background: white;
   padding: 30px;
-  border-radius: 16px;
+  /* border-radius: 16px; */
   box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
   width: 320px;
   min-width: 320px;
