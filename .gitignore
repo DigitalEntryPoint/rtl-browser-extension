@@ -1,0 +1,36 @@
+# Docs folder
+Docs/
+
+# Node modules (if using npm for development)
+node_modules/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.log
+
+# Build files
+dist/
+build/
+
+# Extension packaging
+*.zip
+*.crx
+*.pem
+*.xpi
+
+# Environment files
+.env
+.env.local
+
