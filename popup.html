@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RTL Settings</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Tab Navigation -->
+    <div class="tabs">
+      <button class="tab-button active" data-tab="settings">Settings</button>
+      <button class="tab-button" data-tab="about">About</button>
+    </div>
+
+    <!-- Settings Tab -->
+    <div id="settingsTab" class="tab-content active">
+      <h2>RTL Text Direction</h2>
+      <div class="setting-item">
+        <label for="rtlSwitch">
+          <span class="label-text">RTL Direction</span>
+          <div class="switch">
+            <input type="checkbox" id="rtlSwitch">
+            <span class="slider"></span>
+          </div>
+        </label>
+      </div>
+      
+      <div class="setting-item">
+        <label for="fontSwitch">
+          <span class="label-text">Tahoma Font</span>
+          <div class="switch">
+            <input type="checkbox" id="fontSwitch">
+            <span class="slider"></span>
+          </div>
+        </label>
+      </div>
+      
+      <div class="setting-item">
+        <label for="bothSwitch">
+          <span class="label-text">Both (RTL + Tahoma)</span>
+          <div class="switch">
+            <input type="checkbox" id="bothSwitch">
+            <span class="slider"></span>
+          </div>
+        </label>
+      </div>
+
+      <div class="domain-info">
+        <small id="currentDomain">Current domain: Loading...</small>
+      </div>
+    </div>
+
+    <!-- About Tab -->
+    <div id="aboutTab" class="tab-content">
+      <h2>About</h2>
+      <div class="about-content">
+        <div class="about-section">
+          <h3>RTL Browser Extension</h3>
+          <p class="version">Version 1.0</p>
+        </div>
+        
+        <div class="about-section">
+          <h4>Developer</h4>
+          <div class="developer-info">
+            <p class="dev-name">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                <circle cx="12" cy="7" r="4"></circle>
+              </svg>
+              <span id="developerName">[YOUR NAME]</span>
+            </p>
+            <p class="dev-email">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <a href="mailto:[YOUR EMAIL]" id="developerEmail">[YOUR EMAIL]</a>
+            </p>
+          </div>
+        </div>
+
+        <div class="about-section">
+          <h4>Description</h4>
+          <p class="description">
+            This extension allows you to change text direction to RTL (Right-to-Left) and apply custom fonts on a per-domain basis. Perfect for reading content in Persian, Arabic, Hebrew, and other RTL languages.
+          </p>
+        </div>
+
+        <div class="about-section">
+          <h4>Features</h4>
+          <ul class="features-list">
+            <li>RTL text direction control</li>
+            <li>Tahoma font application</li>
+            <li>Combined RTL + Font mode</li>
+            <li>Per-domain settings storage</li>
+            <li>Automatic settings restore</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
+
